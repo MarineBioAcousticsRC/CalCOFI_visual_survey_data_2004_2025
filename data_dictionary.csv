@@ -43,7 +43,7 @@
 "sightings","sp2Percent","Percent of group that is Species2","%"
 "sightings","OriginalEffortFlag_ON_OFF_","On effort","ON"
 "sightings","OriginalTransect_ON_OFF_","On transect","ON, OFF"
-"sightings","PrimaryBehaviour","Primary behaviour","see codes (some codes differ before 2016)"
+"sightings","PrimaryBehaviour","Primary behaviour","see codes (pre-2016 paper-sheet codes renumbered to CountCOFI codes)"
 "sightings","OtherBehaviour1","Secondary behaviour","see codes (some codes differ before 2016)"
 "sightings","Comments","Comments",""
 "segments","Cruise","Cruise","CCyyyy-mm"
