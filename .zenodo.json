@@ -11,9 +11,6 @@
     {"name": "Whitaker, Katherine", "affiliation": "Scripps Institution of Oceanography, University of California San Diego"},
     {"name": "Baumann-Pickering, Simone", "affiliation": "Scripps Institution of Oceanography, University of California San Diego", "orcid": "0000-0002-3428-3577"}
   ],
-  "contributors": [
-    {"name": "Giddings, Ashlyn", "type": "DataCurator"}
-  ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": ["CalCOFI", "cetaceans", "marine mammals", "visual survey", "line transect", "distance sampling", "California Current"],
