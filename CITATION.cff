@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "CalCOFI cetacean visual survey data, 2004-2025"
+authors:
+  - family-names: Alksne
+    given-names: Michaela N.
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+    orcid: "https://orcid.org/0009-0002-2284-1639"
+  - family-names: Thomas
+    given-names: Len
+    affiliation: "School of Mathematics and Statistics, University of St Andrews"
+    orcid: "https://orcid.org/0000-0002-7436-067X"
+  - family-names: Hildebrand
+    given-names: John A.
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+    orcid: "https://orcid.org/0000-0002-5418-9799"
+  - family-names: Jones
+    given-names: Joshua M.
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+  - family-names: Thayre
+    given-names: Bruce J.
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+  - family-names: Whitaker
+    given-names: Katherine
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+  - family-names: Baumann-Pickering
+    given-names: Simone
+    affiliation: "Scripps Institution of Oceanography, University of California San Diego"
+    orcid: "https://orcid.org/0000-0002-3428-3577"
+license: CC-BY-4.0
+repository: "https://github.com/MarineBioAcousticsRC/CalCOFI_visual_survey_data_2004_2025"
+keywords:
+  - CalCOFI
+  - cetaceans
+  - visual survey
+  - distance sampling

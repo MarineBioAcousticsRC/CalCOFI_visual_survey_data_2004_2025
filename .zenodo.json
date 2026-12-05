@@ -1,0 +1,24 @@
+{
+  "upload_type": "dataset",
+  "title": "CalCOFI cetacean visual survey data, 2004-2025",
+  "description": "Cetacean sightings and visual survey effort from the California Cooperative Oceanic Fisheries Investigations (CalCOFI) cruises in the southern California Current, 2004-2025. Files: on-effort cetacean sightings, effort segments, the survey event log (metadata) for 2005-2025, a data dictionary, a codebook, the observation protocol and the CountCOFI manual.",
+  "creators": [
+    {"name": "Alksne, Michaela N.", "affiliation": "Scripps Institution of Oceanography, University of California San Diego", "orcid": "0009-0002-2284-1639"},
+    {"name": "Thomas, Len", "affiliation": "School of Mathematics and Statistics, University of St Andrews", "orcid": "0000-0002-7436-067X"},
+    {"name": "Hildebrand, John A.", "affiliation": "Scripps Institution of Oceanography, University of California San Diego", "orcid": "0000-0002-5418-9799"},
+    {"name": "Jones, Joshua M.", "affiliation": "Scripps Institution of Oceanography, University of California San Diego"},
+    {"name": "Thayre, Bruce J.", "affiliation": "Scripps Institution of Oceanography, University of California San Diego"},
+    {"name": "Whitaker, Katherine", "affiliation": "Scripps Institution of Oceanography, University of California San Diego"},
+    {"name": "Baumann-Pickering, Simone", "affiliation": "Scripps Institution of Oceanography, University of California San Diego", "orcid": "0000-0002-3428-3577"}
+  ],
+  "contributors": [
+    {"name": "Giddings, Ashlyn", "type": "DataCurator"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["CalCOFI", "cetaceans", "marine mammals", "visual survey", "line transect", "distance sampling", "California Current"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/m1alksne/CalCOFI-bootstrap-density", "relation": "isReferencedBy", "resource_type": "software", "scheme": "url"}
+  ],
+  "notes": "Funding: Chief of Naval Operations (CNO N45) and the United States Pacific Fleet, award numbers N00244-11-1-027, N00244-12-C-0058, W9126G-14-2-0040, W9126G-15-2-0032, N62473-16-2-0012, N62473-17-2-0014, N62473-18-2-0016, N62473-19-2-0028, N62473-20-2-0012, N62473-21-2-0012, N62473-22-2-0014 and N62473-26-2-0001."
+}
